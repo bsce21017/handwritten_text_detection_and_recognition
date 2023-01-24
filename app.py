@@ -100,6 +100,8 @@ def save_image_names_to_text_files():
 save_image_names_to_text_files()
 
 #########################################################################################################
+#################### Recognizing part below ###############################
+
 
 np.random.seed(42)
 tf.random.set_seed(42)
@@ -113,6 +115,8 @@ t_images = []
 from os import listdir
 from os.path import isfile, join
 
+import utils.transport
+import utils.session
 # onlyfiles = [f for f in listdir(base_image_path) if isfile(join(base_image_path, f))]
 for f in listdir(base_image_path):
   t_images_path = os.path.join(base_image_path, f)

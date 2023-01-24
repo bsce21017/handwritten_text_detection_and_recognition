@@ -15,6 +15,8 @@ from typing import List
 import argparse
 
 
+import utils.transport
+import utils.session
 list_img_names_serial = []
 
 
